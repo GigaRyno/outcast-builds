@@ -31,6 +31,27 @@
 			"args": [],
 			"size": 88053101,
 			"sha256": "76b24439f1661e542298a0ed68e7ea776615c0d32de9bea923db8b542d0c7a6b"
+		},
+		{
+			"id": "crater",
+			"name": "Crater",
+			"tagline": "Last one standing as the water rises.",
+			"version": "0.1.0",
+			"date": "2026-12-29",
+			"notes": [
+				"First version you can play with friends: host a match or join one from the start menu",
+				"Every round is a new forest, with bots, landmines, bees by day and a tiger at night",
+				"To play from different homes, you both need Tailscale, which is free",
+				"Still early: there is no sound yet, and some things are plain shapes"
+			],
+			"exe": "Crater.exe",
+			"args": [
+				"-windowed",
+				"-ResX=1600",
+				"-ResY=900"
+			],
+			"size": 397796502,
+			"sha256": "bec85b008eacc1ec6afa019fd0f76a63719cd7ad41f46e65bc27e94b9fa84770"
 		}
 	]
 }
