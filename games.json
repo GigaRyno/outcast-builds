@@ -1,1 +1,20 @@
-{"games":[]}
+{
+	"games": [
+		{
+			"id": "grapple-girl",
+			"name": "Grapple Girl",
+			"tagline": "Race your friends with a grappling hook.",
+			"version": "0.1.0",
+			"date": "2026-12-29",
+			"notes": [
+				"First version in Hard R Games",
+				"Up to four people race on one screen, and rivals fill the empty seats",
+				"Race friends on other PCs through the castle. Your PCs must be on the same network or share something like Tailscale"
+			],
+			"exe": "GrappleGirl/GrappleGirl.exe",
+			"args": [],
+			"size": 49058590,
+			"sha256": "9dd6474d48c723e8412e9640ac6cf997fbdd0ac1f227daec846ae1291529aebb"
+		}
+	]
+}
