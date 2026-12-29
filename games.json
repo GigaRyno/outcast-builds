@@ -15,6 +15,22 @@
 			"args": [],
 			"size": 49058590,
 			"sha256": "9dd6474d48c723e8412e9640ac6cf997fbdd0ac1f227daec846ae1291529aebb"
+		},
+		{
+			"id": "ludus",
+			"name": "Ludus",
+			"tagline": "Run a gladiator school in imperial Rome.",
+			"version": "0.1.0",
+			"date": "2026-12-29",
+			"notes": [
+				"First version in Hard R Games",
+				"It opens in your browser. Close the page to quit, and it ends by itself two minutes later",
+				"Play with up to seven friends: choose Invite player in the lobby and send them a link. They need only a browser, on the same network or over something like Tailscale"
+			],
+			"exe": "Ludus/Ludus.exe",
+			"args": [],
+			"size": 88053101,
+			"sha256": "76b24439f1661e542298a0ed68e7ea776615c0d32de9bea923db8b542d0c7a6b"
 		}
 	]
 }
