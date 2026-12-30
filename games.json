@@ -20,19 +20,18 @@
 			"id": "ludus",
 			"name": "Ludus",
 			"tagline": "Run a gladiator school in imperial Rome.",
-			"version": "0.3.0",
+			"version": "0.4.0",
 			"date": "2026-12-30",
 			"notes": [
-				"See every fighter's weapons, shield and armor as pictures before you bet",
-				"The armory is sorted by fighter, so you can see who wears what and what they still need",
-				"Closing the game now saves your week, and you come back to where you left off",
-				"The post-fight report fits its panel, even with big bets and long school names",
-				"The report shows what a fighter walked in with, even if it broke or he died"
+				"Ludus is now a real Windows game in its own window and no longer opens in a browser",
+				"Your campaigns come with you and carry on where you left off",
+				"To play together, everyone needs Ludus from this launcher. Choose Join game and type the code of the person hosting",
+				"Joining from a phone or a browser link no longer works"
 			],
 			"exe": "Ludus/Ludus.exe",
 			"args": [],
-			"size": 100055745,
-			"sha256": "e49e4fb8890672a2b324a7139053762fbc13da339c85a443ad9d05b702d18c01"
+			"size": 146728013,
+			"sha256": "0285ec83fb3604faff824a20b6131400698090106718d6e2d9cd315f3bb15ec8"
 		},
 		{
 			"id": "crater",
