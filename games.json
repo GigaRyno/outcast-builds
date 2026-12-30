@@ -54,6 +54,22 @@
 			],
 			"size": 397796502,
 			"sha256": "bec85b008eacc1ec6afa019fd0f76a63719cd7ad41f46e65bc27e94b9fa84770"
+		},
+		{
+			"id": "moon-ball",
+			"name": "Moon Ball",
+			"tagline": "Bet pretend money on low-gravity handball.",
+			"version": "0.1.0",
+			"date": "2026-12-30",
+			"notes": [
+				"First version: watch two teams play handball on the Moon, and bet pretend money on the winner, the final score or an athlete's stats",
+				"Solo for now. Playing with friends comes in a later update",
+				"Still early: scores run high, and the odds are rough"
+			],
+			"exe": "MoonBall/MoonBall.exe",
+			"args": [],
+			"size": 40251412,
+			"sha256": "5a0f68c63f1c149390862cd4a42d5226b5ac77ddbc74d68169cc2aef79f1ced5"
 		}
 	]
 }
