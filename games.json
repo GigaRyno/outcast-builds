@@ -69,6 +69,24 @@
 			"args": [],
 			"size": 40251412,
 			"sha256": "5a0f68c63f1c149390862cd4a42d5226b5ac77ddbc74d68169cc2aef79f1ced5"
+		},
+		{
+			"id": "watch-shop",
+			"name": "Watch Shop",
+			"tagline": "Flip watches on 47th Street, starting with $50.",
+			"version": "0.1.0",
+			"date": "2026-12-30",
+			"notes": [
+				"The first version of Watch Shop",
+				"Buy watches from the dealers on 47th Street, haggle, fix them up and sell them for more. You start with $50",
+				"Walk with WASD, hold Shift to run, press E to talk to a dealer and Q for your phone",
+				"To quit, press Esc to free the mouse, then close the window. Your day is saved",
+				"Solo for now, and still early: some shops don't open yet, and some things float"
+			],
+			"exe": "WatchShop/WatchShop.exe",
+			"args": [],
+			"size": 132210314,
+			"sha256": "8684955fcec80fd496e8bf844bf7a9fd95e0238463baeaf650b551f36db0cd51"
 		}
 	]
 }
