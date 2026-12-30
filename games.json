@@ -20,18 +20,19 @@
 			"id": "ludus",
 			"name": "Ludus",
 			"tagline": "Run a gladiator school in imperial Rome.",
-			"version": "0.2.1",
+			"version": "0.3.0",
 			"date": "2026-12-30",
 			"notes": [
-				"Opens with the new Outcast Studios logo",
-				"New in 0.2.0: a winning bet always pays more than you staked, and you can see each side's chance before you bet",
-				"New in 0.2.0: sharp new arenas, training academy and fighters. Press B in a fight to show the hitboxes",
-				"Your campaigns carry over"
+				"See every fighter's weapons, shield and armor as pictures before you bet",
+				"The armory is sorted by fighter, so you can see who wears what and what they still need",
+				"Closing the game now saves your week, and you come back to where you left off",
+				"The post-fight report fits its panel, even with big bets and long school names",
+				"The report shows what a fighter walked in with, even if it broke or he died"
 			],
 			"exe": "Ludus/Ludus.exe",
 			"args": [],
-			"size": 100054508,
-			"sha256": "8da2b65fd2a6888a7e9cd46a7e0a101a91b77b81072054831b5306a8c21afa03"
+			"size": 100055745,
+			"sha256": "e49e4fb8890672a2b324a7139053762fbc13da339c85a443ad9d05b702d18c01"
 		},
 		{
 			"id": "crater",
