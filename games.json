@@ -20,17 +20,19 @@
 			"id": "ludus",
 			"name": "Ludus",
 			"tagline": "Run a gladiator school in imperial Rome.",
-			"version": "0.1.0",
+			"version": "0.2.0",
 			"date": "2026-12-29",
 			"notes": [
-				"First version in Hard R Games",
-				"It opens in your browser. Close the page to quit, and it ends by itself two minutes later",
-				"Play with up to seven friends: choose Invite player in the lobby and send them a link. They need only a browser, on the same network or over something like Tailscale"
+				"Bets are worth it: the arena puts its own money on every side, so a winning bet always pays more than you staked",
+				"No more blind bets: see each side's chance, how strong and how hurt every fighter is, and why one side is ahead",
+				"Press Tell me now during a fight to see at once who wins and what your bet pays",
+				"Sharp new arenas, training academy and fighters, and hits that land where you see them. Press B in a fight to show the hitboxes",
+				"Your campaigns carry over"
 			],
 			"exe": "Ludus/Ludus.exe",
 			"args": [],
-			"size": 88053101,
-			"sha256": "76b24439f1661e542298a0ed68e7ea776615c0d32de9bea923db8b542d0c7a6b"
+			"size": 100054011,
+			"sha256": "75a7ef1056081518eac80d4bfb29662ee01ee1f1c6b25085a8449236ade9d87d"
 		},
 		{
 			"id": "crater",
